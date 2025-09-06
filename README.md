@@ -7,6 +7,8 @@ Check the documentation on how to use the library:
 
 ## Installation
 
+> **Note:** This package is tested and supported on Python versions up to 3.11.
+
 - For stable version: `pip install --upgrade openhands_sl`
 - For latest development version: `pip install git+https://github.com/AI4Bharat/OpenHands`
 

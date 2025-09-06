@@ -38,6 +38,9 @@ setuptools.setup(
     packages=setuptools.find_packages(),
     # packages=setuptools.find_packages(exclude=("tests",)),
     include_package_data=True,
+    package_data={
+        'openhands': ['datasets/assets/**/*'],
+    },
     install_requires=install_requires,
     classifiers=[
         "Programming Language :: Python :: 3",
