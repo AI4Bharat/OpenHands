@@ -1,2 +1,2 @@
-__version__ = '0.1.5'
+from .__version import __version__
 from .hub import list_models, list_datasets
