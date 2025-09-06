@@ -1,5 +1,6 @@
 import cv2
-import os, sys, gc
+import os
+import gc
 import time
 import numpy as np
 import mediapipe as mp

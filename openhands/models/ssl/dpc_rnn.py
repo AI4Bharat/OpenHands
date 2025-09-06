@@ -51,10 +51,10 @@ class DPC_RNN_Pretrainer(nn.Module):
     """
     def __init__(
         self,
+        encoder,
         pred_steps=3,
         in_channels=2,
         hidden_dim=256,
-        encoder,
     ):
         super().__init__()
         
@@ -189,11 +189,12 @@ class DPC_RNN_Finetuner(nn.Module):
     """
     def __init__(
         self,
+        encoder,
         num_class=60,
         pred_steps=2,
         in_channels=2,
         hidden_dim=256,
-        encoder,
+        dropout=0.5,
         # graph_args={"layout": "mediapipe-27", "strategy": "spatial"},
     ):
         super().__init__()

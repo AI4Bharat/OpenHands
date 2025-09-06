@@ -2,7 +2,6 @@ import torch
 import random
 import math
 import numpy as np
-import random
 
 
 class Compose:

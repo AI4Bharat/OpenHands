@@ -1,6 +1,5 @@
 import torch
 import torch.nn as nn
-import pytorchvideo
 
 AVAILABLE_3D_BACKBONES = [
     "i3d_r50",

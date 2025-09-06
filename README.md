@@ -7,8 +7,20 @@ Check the documentation on how to use the library:
 
 ## Installation
 
-- For stable version: `pip install --upgrade OpenHands`
+> **Note:** This package is tested and supported on Python versions up to 3.11.
+
+- For stable version: `pip install --upgrade openhands_sl`
 - For latest development version: `pip install git+https://github.com/AI4Bharat/OpenHands`
+
+## Basic Usage
+
+```python
+import openhands as oh
+
+# List available models and datasets
+print(oh.list_models())
+print(oh.list_datasets())
+```
 
 ## License
 

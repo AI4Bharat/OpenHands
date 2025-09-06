@@ -1,4 +1,3 @@
-import os
 import pytorch_lightning as pl
 from pytorch_lightning.loggers import TensorBoardLogger, WandbLogger
 from pytorch_lightning.loggers.base import LoggerCollection

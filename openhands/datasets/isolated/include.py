@@ -1,5 +1,4 @@
 import os
-import re
 import pandas as pd
 from .base import BaseIsolatedDataset
 from ..data_readers import load_frames_from_video

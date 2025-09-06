@@ -21,13 +21,13 @@ exec(open('openhands/__version.py').read(), about)
 
 # Install
 setuptools.setup(
-    name="OpenHands",
+    name="openhands_sl",
     version=about["__version__"],
     description="👐OpenHands : Making Sign Language Recognition Accessible",
     long_description=README,
     long_description_content_type="text/markdown",
     url="https://openhands.ai4bharat.org",
-    download_url="https://pypi.org/project/OpenHands",
+    download_url="https://pypi.org/project/openhands_sl",
     project_urls={
         'Source': "https://github.com/AI4Bharat/OpenHands",
         'Issues': "https://github.com/AI4Bharat/OpenHands/issues",
@@ -38,6 +38,9 @@ setuptools.setup(
     packages=setuptools.find_packages(),
     # packages=setuptools.find_packages(exclude=("tests",)),
     include_package_data=True,
+    package_data={
+        'openhands': ['datasets/assets/**/*'],
+    },
     install_requires=install_requires,
     classifiers=[
         "Programming Language :: Python :: 3",
