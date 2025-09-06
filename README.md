@@ -18,10 +18,6 @@ import openhands as oh
 # List available models and datasets
 print(oh.list_models())
 print(oh.list_datasets())
-
-# Load a pretrained model
-model = oh.load_model("include_pose_finetune_dpc")
-
 ```
 
 ## License
