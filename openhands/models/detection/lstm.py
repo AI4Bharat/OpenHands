@@ -1,4 +1,3 @@
-import torch
 import torch.nn as nn
 
 # Paper: https://arxiv.org/abs/2008.04637

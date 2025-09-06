@@ -1,7 +1,6 @@
 import os
 from glob import glob
 import pandas as pd
-from sklearn.preprocessing import LabelEncoder
 from .base import BaseIsolatedDataset
 from ..data_readers import load_frames_from_video
 

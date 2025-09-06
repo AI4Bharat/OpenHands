@@ -1,4 +1,3 @@
-import os
 import pandas as pd
 from bs4 import BeautifulSoup
 from .base import BaseIsolatedDataset
@@ -28,7 +27,7 @@ class RWTH_Phoenix_Signer03_Dataset(BaseIsolatedDataset):
 
 
     def read_original_dataset(self):
-        df = pd.read_csv(self.split_file, header=None)
+        
 
         with open(self.split_file, 'r') as f:
             data = f.read()

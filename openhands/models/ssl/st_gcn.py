@@ -160,8 +160,6 @@ def normalize_undigraph(A):
     return DAD
 
 
-import torch
-import torch.nn as nn
 
 
 class ConvTemporalGraphical(nn.Module):

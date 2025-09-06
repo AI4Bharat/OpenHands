@@ -1,30 +1,22 @@
-PKL_FOLDER = "ISH-News/corrected_pose_no_sub_one_min_splits"
-output_hdf5 = PKL_FOLDER.rstrip("/") + ".h5"
-
-# Get all pkl files
+import os
+import pickle
 from glob import glob
 from natsort import natsorted
+import h5py
+from tqdm import tqdm
+
+PKL_FOLDER = "ISH-News/corrected_pose_no_sub_one_min_splits"
+output_hdf5 = PKL_FOLDER.rstrip("/") + ".h5"
 
 pkl_files = natsorted(glob(PKL_FOLDER + "/**/*.pkl", recursive=True))
 print(f"Found {len(pkl_files)} pkl files in {PKL_FOLDER}")
 
-# Create output files
-
-import os
-
 os.makedirs(os.path.dirname(output_hdf5), exist_ok=True)
 print(f"Writing output to {output_hdf5}")
-
-import h5py
 
 hf = h5py.File(output_hdf5, "w")
 hf_keypoints = hf.create_group("keypoints")
 hf_visibility = hf.create_group("visibility")
-
-# Convert pkl to h5 datasets
-
-import pickle
-from tqdm import tqdm
 
 dataset_names = set()
 for pkl_file in tqdm(pkl_files, desc="Converting..."):

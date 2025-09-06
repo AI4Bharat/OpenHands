@@ -96,7 +96,7 @@ def load_ssl_backbone(cfg, in_channels, num_class):
         raise ValueError(f"SSL Type '{cfg.type}' not supported.")
 
 def get_model(config, in_channels, num_class):
-    if "pretrained" in config:
+    if "pretrained" in config and isinstance(config.pretrained, omegaconf.DictConfig):
         # Load self-supervised backbone
         return load_ssl_backbone(config.pretrained, in_channels, num_class)
 

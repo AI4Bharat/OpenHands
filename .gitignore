@@ -5,3 +5,11 @@ default/
 dist/
 *.egg-info/
 *.zip
+
+venv/
+.vscode/
+.idea/
+
+__pycache__/
+*.log
+.DS_Store

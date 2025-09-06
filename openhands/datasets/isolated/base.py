@@ -5,9 +5,19 @@ import pickle
 import albumentations as A
 import numpy as np
 import pandas as pd
-import os, warnings
-from ..video_transforms import *
-from ..data_readers import *
+import os
+from ..video_transforms import (
+    Albumentations2DTo3D,
+    NumpyToTensor,
+    RandomTemporalSubsample,
+    TCHW2CTHW,
+    THWC2TCHW,
+)
+from ..data_readers import (
+    list_all_videos,
+    load_frames_from_video,
+    list_all_files,
+)
 
 class BaseIsolatedDataset(torch.utils.data.Dataset):
     """
@@ -233,7 +243,7 @@ class BaseIsolatedDataset(torch.utils.data.Dataset):
         video_path = self.data[index][0]
         label = self.data[index][1]
         imgs = load_frames_from_video(video_path)
-        return imgs, label, video_name
+        return imgs, label, video_path
 
     def __getitem_video(self, index):
         if self.inference_mode:

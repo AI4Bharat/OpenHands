@@ -34,6 +34,6 @@ class GSLDataset(BaseIsolatedDataset):
         if imgs is None:
             # Some folders don't have images in ".jpg" extension.
             imgs = load_frames_from_folder(video_path, pattern="glosses*")
-            if not images:
+            if not imgs:
                 exit(f"No images in {video_path}")
         return imgs, label, video_name

@@ -1,7 +1,6 @@
 import os
 import pandas as pd
 from .base import BaseIsolatedDataset
-import yaml
 
 
 class FingerSpellingDataset(BaseIsolatedDataset):

@@ -3,7 +3,6 @@ python run_classifier.py --config-path=examples/configs/include/ --config-name=g
 '''
 
 import hydra
-import pytorch_lightning as pl
 from openhands.apis.classification_model import ClassificationModel
 from openhands.core.exp_utils import get_trainer
 

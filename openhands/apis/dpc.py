@@ -1,13 +1,12 @@
 import torch
 import torch.nn as nn
-import torch.nn.functional as F
 
 import numpy as np
 import pytorch_lightning as pl
 from pathlib import Path
 
 from functools import partial
-from ..datasets.ssl.dpc_dataset import *
+from ..datasets.ssl.dpc_dataset import WindowedDatasetHDF5, WindowedDatasetPickle
 from ..models.ssl.dpc_rnn import DPC_RNN_Pretrainer,load_weights_from_pretrained
 
 
